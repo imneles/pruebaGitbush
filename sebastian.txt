@@ -1,0 +1,2 @@
+soy sebastian y esta es mi primera contribución
+Estoy aprendiendo Git y GitHub
